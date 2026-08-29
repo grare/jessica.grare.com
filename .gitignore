@@ -1,0 +1,15 @@
+# OS-generated junk
+Thumbs.db
+.DS_Store
+
+# Working drafts and backups (kept locally, not published)
+Backup HTML/
+CaseStudyNoColor.txt
+TravelBite _standalone_.html
+
+# Source art and reference material not used by the site
+images/AdditionalProjects/CannesTicket_R2.ai
+images/AdditionalProjects/10763837_TAFMEK_Website_2018.pdf
+images/AdditionalProjects/FindingNemo_Korch.png
+images/AdditionalProjects/Screen Shot *.png
+images/AdditionalProjects/StrangerThingsInvite_Email_V5.png
