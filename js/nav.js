@@ -26,32 +26,19 @@ const footerTemplate = `
     <div class="grid grid-cols-1 md:grid-cols-2 gap-12 pb-24 border-b border-black/10">
         <div>
             <h3 class="text-xs uppercase tracking-[0.3em] font-black mb-6 text-gray-400">Get in Touch</h3>
-            <a href="mailto:hello@jessicagrare.com" class="text-3xl md:text-5xl poppins-black uppercase hover:text-gray-500 transition-colors duration-300">
-                hello@jessicagrare.com
+            <a href="mailto:jessica@grare.com" class="text-3xl md:text-5xl poppins-black uppercase hover:text-gray-500 transition-colors duration-300">
+                jessica@grare.com
             </a>
         </div>
         <div class="flex md:justify-end items-end">
             <p class="text-sm uppercase tracking-widest leading-relaxed text-right">
-                Based in New York City<br>
+                Based in New Jersey<br>
                 Available for Freelance & Art Direction
             </p>
         </div>
     </div>
 
     <div class="pt-12 flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mb-20">
-        <div>
-            <span class="text-[10px] uppercase tracking-widest font-medium text-gray-400">Next Project</span>
-            <a href="next-project.html" class="group block mt-4">
-                <div class="flex items-center gap-8">
-                    <h3 class="text-5xl md:text-8xl poppins-black uppercase leading-none italic md:not-italic group-hover:italic transition-all duration-300 ease-in-out">
-                        Nike: Speed
-                    </h3>
-                    <svg width="60" height="40" viewBox="0 0 72 48" fill="none" class="transition-transform duration-500 group-hover:translate-x-6">        
-                        <path d="M0 20H56L40 4L45 0L72 24L45 48L40 44L56 28H0V20Z" fill="black"/>
-                    </svg>
-                </div>
-            </a>
-        </div>
         <a href="/design/" class="text-[10px] font-regular uppercase tracking-widest border-b border-black pb-1 hover:text-gray-400 hover:border-gray-400 transition mb-2">Back to Home</a>
     </div>
 </footer>
