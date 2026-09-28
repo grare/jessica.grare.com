@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jessica Grare | About</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&family=Playfair+Display:ital,wght@1,900&display=swap" rel="stylesheet">
     <style>
@@ -31,143 +32,6 @@
             transform: scaleX(0); transform-origin: left; transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
         }
         .link-under:hover::after { transform: scaleX(1); }
-
-        /* ── Relume-style Career Timeline ── */
-        .timeline_component {
-            position: relative;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 80px 0 40px;
-        }
-
-        .timeline_line {
-            position: absolute;
-            left: 50%;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background-color: #d1d5db;
-            transform: translateX(-50%);
-        }
-
-        .timeline_line-progress {
-            position: absolute;
-            left: 50%;
-            top: 0;
-            width: 2px;
-            height: 0;
-            background-color: #000;
-            transform: translateX(-50%);
-            transition: height 0.3s ease-out;
-            z-index: 1;
-        }
-
-        .timeline_item {
-            position: relative;
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            width: 100%;
-            margin-bottom: 120px;
-            z-index: 2;
-        }
-
-        .timeline_item:nth-child(even) { flex-direction: row-reverse; }
-
-        .timeline_left,
-        .timeline_right { width: 43%; }
-
-        .timeline_date-text {
-            font-size: 3.5rem;
-            font-weight: 900;
-            line-height: 1;
-            letter-spacing: -0.02em;
-            color: #d1d5db;
-            transition: color 0.4s ease;
-        }
-
-        .timeline_item.is-active .timeline_date-text { color: #000; }
-
-        .timeline_item:nth-child(odd) .timeline_left { text-align: right; }
-
-        .timeline_text-wrapper {
-            opacity: 0.2;
-            transform: translateX(20px);
-            transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
-        }
-
-        .timeline_item:nth-child(even) .timeline_text-wrapper { transform: translateX(-20px); }
-
-        .timeline_item.is-active .timeline_text-wrapper {
-            opacity: 1;
-            transform: translateX(0);
-        }
-
-        .timeline_company {
-            font-size: 0.65rem;
-            font-weight: 700;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: #9ca3af;
-            margin: 0 0 6px 0;
-        }
-
-        .timeline_title {
-            font-size: 1.4rem;
-            font-weight: 700;
-            margin: 0 0 10px 0;
-            letter-spacing: -0.01em;
-        }
-
-        .timeline_paragraph {
-            color: #6b7280;
-            font-size: 1rem;
-            line-height: 1.6;
-            margin: 0;
-        }
-
-        .timeline_dot {
-            position: absolute;
-            left: 50%;
-            top: 25px;
-            width: 14px;
-            height: 14px;
-            background-color: #fafafa;
-            border: 2px solid #d1d5db;
-            border-radius: 50%;
-            transform: translateX(-50%);
-            transition: all 0.3s ease;
-            z-index: 3;
-        }
-
-        .timeline_item.is-active .timeline_dot {
-            background-color: #000;
-            border-color: #000;
-            box-shadow: 0 0 0 6px rgba(0,0,0,0.06);
-        }
-
-        @media (max-width: 767px) {
-            .timeline_component { padding: 40px 0 20px; }
-
-            .timeline_line,
-            .timeline_line-progress { left: 20px; transform: none; }
-
-            .timeline_item,
-            .timeline_item:nth-child(even) {
-                flex-direction: column;
-                padding-left: 52px;
-                margin-bottom: 72px;
-            }
-
-            .timeline_left,
-            .timeline_right { width: 100%; text-align: left !important; }
-
-            .timeline_date-text { font-size: 2.2rem; margin-bottom: 8px; }
-
-            .timeline_dot { left: 20px; top: 8px; transform: translateX(-50%); }
-
-            .timeline_text-wrapper { transform: none !important; opacity: 0.2; }
-        }
     </style>
 </head>
 	
@@ -235,33 +99,6 @@
                     </div>
                 </div>
 
-				<!-- Specialties and Experience
-                <hr class="border-0 border-t border-black/10">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-12">
-                    <div>
-                        <h4 class="text-[10px] uppercase tracking-[0.2em] font-black mb-6 text-gray-400">Specialties</h4>
-                        <ul class="space-y-3 text-sm font-medium uppercase tracking-wider">
-                            <li>Creative Direction</li>
-                            <li>Experimental Typography</li>
-                            <li>Digital and Print Design</li>
-                            <li>Animation</li>
-                            <li>Convention Design</li>
-                            <li>AI-Augmented Workflows</li>
-                        </ul>
-							<br>
-                    </div>
-                    <div>
-                        <h4 class="text-[10px] uppercase tracking-[0.2em] font-black mb-6 text-gray-400">Experience</h4>
-                        <ul class="space-y-3 text-sm font-medium uppercase tracking-wider">
-                            <li>Love, Rose: Events & Design — 2020-Present</li>
-                            <li>McCann Health NJ — 2017-2023</li>
-                            <li>Freelance — 2017 to Present</li>
-                            <li>The S3 Agency — 2016</li>
-                            <li>Freelance & Photography — 2014-2016</li>
-                        </ul>
-                    </div>
-                </div> -->
-				
 				<!-- View My CV -->
             <a href="Resume.pdf" target="_blank" class="group block border-[1px] border-black p-10 md:p-14 hover:bg-black hover:text-white transition-all duration-500">
                 <div class="flex justify-between items-center">
@@ -273,136 +110,15 @@
                 </div>
             </a>
             <hr class="border-0 border-t border-black/10">
-		</section>
-			<!-- Timeline Section (hidden) -->
-			<div class="border-t border-black/10 pt-12 hidden">
-				<h2 class="text-3xl font-bold mb-2 leading-tight tracking-tight">Adaptability is my creative foundation.</h2>
-				<p class="text-sm uppercase tracking-[0.2em] font-bold text-gray-400 mb-0">Career Timeline</p>
-			</div>
-
-			<div class="timeline_component hidden">
-				<div class="timeline_line"></div>
-				<div class="timeline_line-progress" id="timeline-progress"></div>
-
-				<!-- 2020–Present: Love, Rose -->
-				<div class="timeline_item">
-					<div class="timeline_left">
-						<div class="timeline_date-text">2020</div>
-					</div>
-					<div class="timeline_dot"></div>
-					<div class="timeline_right">
-						<div class="timeline_text-wrapper">
-							<p class="timeline_company">Love, Rose: Events &amp; Design</p>
-							<h3 class="timeline_title">Founder &amp; Creative Director</h3>
-							<p class="timeline_paragraph">Built a boutique event planning and design studio from the ground up. Delivering full-service creative production for weddings, private events, and social clients — from concept to visual execution.</p>
-						</div>
-					</div>
-				</div>
-
-				<!-- 2017–2023: McCann Health NJ -->
-				<div class="timeline_item">
-					<div class="timeline_left">
-						<div class="timeline_date-text">2017</div>
-					</div>
-					<div class="timeline_dot"></div>
-					<div class="timeline_right">
-						<div class="timeline_text-wrapper">
-							<p class="timeline_company">McCann Health NJ</p>
-							<h3 class="timeline_title">Senior Art Director</h3>
-							<p class="timeline_paragraph">Led creative on global and local pharmaceutical campaigns under strict regulatory scrutiny. Launched brands across digital, print, convention, and 360° touchpoints for some of the industry's most demanding clients.</p>
-						</div>
-					</div>
-				</div>
-
-				<!-- 2016: The S3 Agency -->
-				<div class="timeline_item">
-					<div class="timeline_left">
-						<div class="timeline_date-text">2016</div>
-					</div>
-					<div class="timeline_dot"></div>
-					<div class="timeline_right">
-						<div class="timeline_text-wrapper">
-							<p class="timeline_company">The S3 Agency</p>
-							<h3 class="timeline_title">Art Director</h3>
-							<p class="timeline_paragraph">Consumer-facing brand advertising across digital and traditional media. Focused on integrated visual storytelling and campaign development for national and regional brands.</p>
-						</div>
-					</div>
-				</div>
-
-				<!-- 2015–2016: Freelance Designer -->
-				<div class="timeline_item">
-					<div class="timeline_left">
-						<div class="timeline_date-text">2015</div>
-					</div>
-					<div class="timeline_dot"></div>
-					<div class="timeline_right">
-						<div class="timeline_text-wrapper">
-							<p class="timeline_company">Freelance</p>
-							<h3 class="timeline_title">Designer &amp; Photographer</h3>
-							<p class="timeline_paragraph">Independent design consulting across brand identity, print, and digital. Simultaneously building a photography practice spanning events, portraiture, and editorial work.</p>
-						</div>
-					</div>
-				</div>
-
-				<!-- 2014: Beginnings -->
-				<div class="timeline_item">
-					<div class="timeline_left">
-						<div class="timeline_date-text">2014</div>
-					</div>
-					<div class="timeline_dot"></div>
-					<div class="timeline_right">
-						<div class="timeline_text-wrapper">
-							<p class="timeline_company">Fine Arts Foundation</p>
-							<h3 class="timeline_title">Where It Started</h3>
-							<p class="timeline_paragraph">A foundation in fine arts — pens, paper, and paint — taught deep observation skills that now inform every creative problem. The beginning of a refusal to stay in one lane.</p>
-						</div>
-					</div>
-				</div>
-
-			</div>
-
-
+            </div>
+        </section>
 				<!-- Footer -->
 				<div class="flex flex-wrap gap-x-12 gap-y-2 pt-12">
                     <a href="mailto:jessica@grare.com" class="link-under font-regular text-xs uppercase tracking-[0.2em] py-3 inline-block">Contact</a>
                     <a href="https://www.linkedin.com/in/jessicagrare/" class="link-under font-regular text-xs uppercase tracking-[0.2em] py-3 inline-block">LinkedIn</a>
                     <a href="https://jessica.grare.com" class="link-under font-regular text-xs uppercase tracking-[0.2em] py-3 inline-block">Photography</a>
                 </div>
-            </div>
-			
-					
-        </section>
     </main>
-
-<script>
-    (function () {
-        var items = document.querySelectorAll('.timeline_item');
-        var progressBar = document.getElementById('timeline-progress');
-        var timelineComp = document.querySelector('.timeline_component');
-
-        function handleScroll() {
-            if (!timelineComp) return;
-            var triggerPoint = window.innerHeight * 0.65;
-            var maxProgressHeight = 0;
-
-            items.forEach(function (item) {
-                var dotTop = item.getBoundingClientRect().top + 25;
-                if (dotTop < triggerPoint) {
-                    item.classList.add('is-active');
-                    var progressVal = (item.offsetTop - timelineComp.offsetTop) + 25;
-                    if (progressVal > maxProgressHeight) maxProgressHeight = progressVal;
-                } else {
-                    item.classList.remove('is-active');
-                }
-            });
-
-            if (progressBar) progressBar.style.height = maxProgressHeight + 'px';
-        }
-
-        window.addEventListener('scroll', handleScroll, { passive: true });
-        handleScroll();
-    })();
-</script>
 
 </body>
 </html>
