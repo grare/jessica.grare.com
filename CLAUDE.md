@@ -16,7 +16,7 @@ This site has two distinct visual systems that must not be mixed:
 - Entry point: `index.html` — a persistent shell with a fixed sidebar nav and a central `<iframe id="content-frame">` that loads all gallery content
 - Pages load into the iframe via `target="content-frame"` links; they are **not** standalone navigable pages
 - Stylesheets: `css/styles.css` (shell layout) + `css/subpages.css` (gallery, lightbox, about, contact within iframe)
-- Scripts: `js/menu.js` (mobile hamburger), `js/script.js` / `js/lightbox.js` (gallery lightbox), `js/slideshow.js`
+- Scripts: `js/menu.js` (mobile hamburger; `index.html` only), `js/lightbox.js` (gallery lightbox; loaded by all 7 category pages), `js/slideshow.js` (`home.html` hero only)
 - Color scheme: `#000`/`#111` backgrounds, `#eee` text, no Tailwind
 - Gallery pages use CSS column-based masonry (4 → 3 → 2 → 1 col responsive via `column-count`)
 
@@ -28,11 +28,11 @@ This site has two distinct visual systems that must not be mixed:
 - Key classes: `.poppins-black` (weight 900, tight tracking), `.serif-italic` (Playfair Display italic), `.link-under` (animated retract underline)
 - Pages: `AboutDesigner.html`, `design/index.html` (the portfolio work index, served at `/design/`), `mirum.html`, `northlandz.html`, `HornHeartbreak.html`, `LoveRose.html`, `NovoSogroya.html`, `project-detail.html`, `book.html`
 - `creativeindex.html` at the repo root is a redirect stub to `/design/` for backward compatibility — do not edit it as if it were the work page
-- `js/nav.js` dynamically injects a nav bar and footer into these pages — check it before hardcoding nav HTML on new Tailwind pages
+- Each Tailwind page carries its own inline `<nav>` and `<footer>` markup — there is no shared nav include. When adding a page, copy the nav/footer block from an existing one and keep them in sync by hand
 
 ## Adding New Pages
 
-**Gallery page (dark system):** Copy an existing category page (e.g. `NATURE.html`). Include `css/subpages.css` and `js/script.js`. Add a link in `index.html`'s sidebar with `target="content-frame"`.
+**Gallery page (dark system):** Copy an existing category page (e.g. `NATURE.html`). Include `css/subpages.css` and `js/lightbox.js`. Add a link in `index.html`'s sidebar with `target="content-frame"`.
 
 **Project/case study page (light system):** Copy `mirum.html` or `northlandz.html` as a template. Do **not** add an iframe or sidebar. Link from `design/index.html`.
 
